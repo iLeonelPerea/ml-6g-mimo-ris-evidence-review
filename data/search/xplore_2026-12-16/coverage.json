@@ -1,0 +1,86 @@
+{
+ "database": "IEEE Xplore and OpenAlex",
+ "started_utc": "2026-12-17T04:21:29+00:00",
+ "finished_utc": "2026-12-17T04:21:46+00:00",
+ "reference": "data/search/xplore_2026-12-16",
+ "export": "data/search/openalex_2026-10-21",
+ "today": "data/search/drift_2026-12-16",
+ "reference_count": 1881,
+ "by_xplore_year": {
+  "2024": {
+   "reference": 400,
+   "in_export": 285,
+   "in_search_today": 285
+  },
+  "2025": {
+   "reference": 484,
+   "in_export": 472,
+   "in_search_today": 478
+  },
+  "2026": {
+   "reference": 997,
+   "in_export": 281,
+   "in_search_today": 961
+  }
+ },
+ "in_export": {
+  "n": 1038,
+  "of": 1881,
+  "percent": 55.2
+ },
+ "in_search_today": {
+  "n": 1724,
+  "of": 1881,
+  "percent": 91.7
+ },
+ "returned_today_by_openalex_year": {
+  "2024": {
+   "n": 423,
+   "of": 425,
+   "percent": 99.5
+  },
+  "2025": {
+   "n": 481,
+   "of": 582,
+   "percent": 82.6
+  },
+  "2026": {
+   "n": 134,
+   "of": 717,
+   "percent": 18.7
+  }
+ },
+ "missing_today": 157,
+ "missing_reasons": {
+  "outside the filter: date": 112,
+  "the query does not find it": 7,
+  "not in OpenAlex": 29,
+  "no abstract in OpenAlex": 6,
+  "outside the filter: type": 3
+ },
+ "missing_reasons_by_xplore_year": {
+  "2024": {
+   "outside the filter: date": 111,
+   "the query does not find it": 2,
+   "outside the filter: type": 2
+  },
+  "2025": {
+   "not in OpenAlex": 5,
+   "outside the filter: type": 1
+  },
+  "2026": {
+   "not in OpenAlex": 24,
+   "the query does not find it": 5,
+   "no abstract in OpenAlex": 6,
+   "outside the filter: date": 1
+  }
+ },
+ "inside_the_window": {
+  "n": 1724,
+  "of": 1737,
+  "percent": 99.3
+ },
+ "credits_used": 37,
+ "python": "3.15.2",
+ "script_sha256": "8c5939fd26a022480b29df1a76ee4bdac44b11ee190f4a05ab16628d84344d2c"
+}

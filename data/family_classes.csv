@@ -1,0 +1,130 @@
+doi,family,class,note
+10.1109/jiot.2024.3411695,generative,conditional estimator,estimates user distances for sensing
+10.1109/jiot.2024.3495212,generative,synthetic training data,
+10.1109/jiot.2025.3527441,generative,other,a GAN replaces the critic
+10.1109/jiot.2025.3543823,generative,generator of the design,
+10.1109/jiot.2025.3590631,generative,synthetic training data,
+10.1109/jiot.2025.3645359,generative,compression or representation,VAE compresses the state and action
+10.1109/jsac.2025.3531577,generative,synthetic training data,diffusion generates representative channels per location
+10.1109/jsac.2025.3584499,generative,conditional estimator,
+10.1109/jsac.2026.3663274,generative,prior of the channel,
+10.1109/jsac.2026.3666741,generative,conditional estimator,diffusion refines the CSI reconstructed at the BS
+10.1109/lcomm.2025.3558561,generative,synthetic training data,
+10.1109/lcomm.2025.3581239,generative,conditional estimator,GAN in channel extrapolation
+10.1109/lcomm.2025.3600872,generative,generator of the design,
+10.1109/lcomm.2025.3645078,generative,prior of the channel,"diffusion noise predictor trained on channel samples whose reverse steps refine the estimate, read as a prior"
+10.1109/lwc.2024.3402102,generative,generator of the design,
+10.1109/lwc.2024.3415633,generative,compression or representation,
+10.1109/lwc.2024.3431525,generative,conditional estimator,"conditional diffusion trained on true channels with pilot guidance, read as an estimator; it could also be read as a guided prior"
+10.1109/lwc.2024.3466117,generative,synthetic training data,CVAE augments probing-beam measurements
+10.1109/lwc.2024.3474570,generative,prior of the channel,
+10.1109/lwc.2024.3503066,generative,compression or representation,VQ-VAE compresses pilot observations for feedback
+10.1109/lwc.2025.3590800,generative,prior of the channel,
+10.1109/lwc.2025.3617170,generative,conditional estimator,
+10.1109/ojcoms.2025.3539355,generative,generator of the design,
+10.1109/ojcoms.2025.3544871,generative,prior of the channel,
+10.1109/ojcoms.2026.3679776,generative,prior of the channel,
+10.1109/ojcoms.2026.3699200,generative,conditional estimator,
+10.1109/ojcoms.2026.3702034,generative,synthetic training data,
+10.1109/tccn.2024.3391309,generative,conditional estimator,
+10.1109/tccn.2024.3435478,generative,conditional estimator,a transposed-convolution network that the pattern of the generative family names; it maps the pilots to the channel
+10.1109/tccn.2024.3454222,generative,synthetic training data,
+10.1109/tccn.2024.3519384,generative,other,"the generative part, a WGAN-GP, serves the reinforcement learning of the resource allocation; the estimator is a CNN"
+10.1109/tccn.2025.3537103,generative,conditional estimator,
+10.1109/tccn.2025.3538878,generative,conditional estimator,VAE denoises the channel
+10.1109/tccn.2025.3553315,generative,other,the federated model is itself a diffusion model
+10.1109/tccn.2025.3566047,generative,conditional estimator,
+10.1109/tccn.2025.3597694,generative,conditional estimator,
+10.1109/tccn.2025.3631051,generative,generator of the design,
+10.1109/tccn.2025.3633734,generative,other,pretrained diffusion models in the perception front end
+10.1109/tccn.2026.3656419,generative,generator of the design,
+10.1109/tcomm.2024.3453416,generative,generator of the design,
+10.1109/tcomm.2024.3469542,generative,generator of the design,
+10.1109/tcomm.2025.3541047,generative,conditional estimator,
+10.1109/tcomm.2025.3556753,generative,prior of the channel,
+10.1109/tcomm.2026.3678629,generative,conditional estimator,
+10.1109/tgcn.2024.3416617,generative,conditional estimator,
+10.1109/tgcn.2025.3599914,generative,conditional estimator,
+10.1109/tgcn.2026.3693617,generative,conditional estimator,
+10.1109/tmc.2024.3350078,generative,compression or representation,conditional VAE as action representation
+10.1109/tmc.2024.3495719,generative,generator of the design,"VAE latent space of the precoders, decoded from a location"
+10.1109/tmc.2024.3502685,generative,generator of the design,
+10.1109/tmc.2025.3633953,generative,generator of the design,
+10.1109/tmc.2026.3673506,generative,conditional estimator,the VAE decoder of a causal model estimates the channel variables from images
+10.1109/tmc.2026.3712170,generative,synthetic training data,CVAE generates missing modality features
+10.1109/tmc.2026.3717110,generative,conditional estimator,
+10.1109/tmlcn.2025.3547689,generative,conditional estimator,
+10.1109/tmlcn.2025.3559472,generative,conditional estimator,
+10.1109/tmlcn.2025.3638983,generative,compression or representation,
+10.1109/tsp.2023.3348202,generative,prior of the channel,
+10.1109/tvt.2024.3371012,generative,conditional estimator,"the diffusion term of a stochastic differential equation, used for prediction"
+10.1109/tvt.2024.3409192,generative,generator of the design,
+10.1109/tvt.2024.3493463,generative,synthetic training data,
+10.1109/tvt.2025.3526617,generative,conditional estimator,
+10.1109/tvt.2025.3542267,generative,compression or representation,
+10.1109/tvt.2025.3561809,generative,generator of the design,
+10.1109/tvt.2025.3579713,generative,generator of the design,
+10.1109/tvt.2025.3584843,generative,other,a GAN in the critic
+10.1109/tvt.2025.3647714,generative,conditional estimator,conditional diffusion conditioned on the received pilots
+10.1109/twc.2024.3392881,generative,conditional estimator,GAN detects the transmitted symbols
+10.1109/twc.2024.3406952,generative,synthetic training data,VAE augments the channel errors
+10.1109/twc.2024.3413858,generative,conditional estimator,
+10.1109/twc.2024.3418612,generative,synthetic training data,
+10.1109/twc.2024.3426525,generative,compression or representation,
+10.1109/twc.2024.3451561,generative,conditional estimator,
+10.1109/twc.2024.3485128,generative,conditional estimator,CGAN infills missing antennas
+10.1109/twc.2024.3495720,generative,compression or representation,VQ-VAE semantic codec
+10.1109/twc.2024.3524911,generative,conditional estimator,autoregressive generative Transformer that extrapolates the downlink channel
+10.1109/twc.2025.3549592,generative,prior of the channel,
+10.1109/twc.2025.3555685,generative,synthetic training data,channel synthesized from electromagnetic properties
+10.1109/twc.2025.3563910,generative,synthetic training data,C-GAN digital twin of the network
+10.1109/twc.2025.3600286,generative,synthetic training data,
+10.1109/twc.2025.3604846,generative,prior of the channel,
+10.1109/twc.2025.3623623,generative,conditional estimator,
+10.1109/twc.2025.3633144,generative,compression or representation,
+10.1109/twc.2025.3636585,generative,prior of the channel,
+10.1109/twc.2026.3669634,generative,prior of the channel,
+10.1109/twc.2026.3680987,generative,generator of the design,
+10.1109/twc.2026.3692586,generative,conditional estimator,diffusion imputes the cascaded channel
+10.1109/jiot.2024.3423008,graph,system size,
+10.1109/jsac.2025.3536539,graph,system size,
+10.1109/lcomm.2024.3363450,graph,system size,
+10.1109/lcomm.2025.3620747,graph,system size,
+10.1109/lwc.2024.3400927,graph,system size,
+10.1109/lwc.2025.3546633,graph,system size,
+10.1109/tccn.2024.3440921,graph,other condition,another amplifier model
+10.1109/tccn.2025.3588245,graph,system size,
+10.1109/tcomm.2024.3375816,graph,system size,
+10.1109/tcomm.2024.3468208,graph,system size,
+10.1109/tcomm.2024.3490493,graph,other condition,other scenarios
+10.1109/tcomm.2025.3558504,graph,system size,
+10.1109/tcomm.2025.3568216,graph,system size,
+10.1109/tcomm.2025.3587011,graph,system size,
+10.1109/tcomm.2025.3599892,graph,system size,
+10.1109/tcomm.2025.3600529,graph,other condition,other noise powers and Rician factors
+10.1109/tmc.2025.3558790,graph,system size,
+10.1109/tmc.2025.3563072,graph,system size,
+10.1109/tmc.2026.3697269,graph,system size,
+10.1109/tmlcn.2024.3420269,graph,system size,
+10.1109/tmlcn.2024.3480044,graph,system size,
+10.1109/tvt.2024.3477601,graph,system size,
+10.1109/tvt.2024.3514860,graph,system size,
+10.1109/tvt.2025.3544063,graph,system size,
+10.1109/tvt.2025.3559445,graph,system size,
+10.1109/tvt.2025.3589434,graph,system size,
+10.1109/tvt.2025.3590145,graph,system size,
+10.1109/tvt.2025.3619087,graph,system size,
+10.1109/tvt.2026.3721078,graph,system size,
+10.1109/twc.2024.3358903,graph,system size,
+10.1109/twc.2024.3496393,graph,other condition,longer sequences of frames
+10.1109/twc.2025.3536178,graph,other condition,mutual coupling
+10.1109/twc.2025.3543176,graph,other condition,another channel model after adaptation
+10.1109/twc.2025.3550315,graph,system size,
+10.1109/twc.2025.3551763,graph,system size,
+10.1109/twc.2025.3576298,graph,system size,
+10.1109/twc.2025.3585772,graph,system size,
+10.1109/twc.2025.3590424,graph,system size,
+10.1109/twc.2025.3618614,graph,system size,
+10.1109/twc.2025.3633144,graph,other condition,unseen ray-traced environments; the numbers of users stay in the training range
+10.1109/twc.2026.3674789,graph,system size,
+10.1109/twc.2026.3709579,graph,system size,

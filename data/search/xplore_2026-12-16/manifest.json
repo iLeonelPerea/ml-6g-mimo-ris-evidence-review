@@ -1,0 +1,67 @@
+{
+ "database": "IEEE Xplore",
+ "endpoint": "https://ieeexplore.ieee.org/rest/search (the public search that the pages of Xplore call, without signing in)",
+ "run": "2026-12-16, local time UTC-6, from a page of ieeexplore.ieee.org",
+ "code": "collect.js",
+ "field": "Abstract",
+ "journals": "the fourteen of survey_protocol.JOURNALS, as PublicationTitle refinements",
+ "ranges": [
+  "2024_2026_Year"
+ ],
+ "rows_per_page": 100,
+ "pause_seconds": 1.5,
+ "queries": {
+  "RIS": {
+   "total": 642,
+   "pages": 7
+  },
+  "DET": {
+   "total": 65,
+   "pages": 1
+  },
+  "CSI": {
+   "total": 242,
+   "pages": 3
+  },
+  "BF": {
+   "total": 228,
+   "pages": 3
+  },
+  "OTFS": {
+   "total": 68,
+   "pages": 1
+  },
+  "ISAC": {
+   "total": 347,
+   "pages": 4
+  },
+  "NTN": {
+   "total": 506,
+   "pages": 6
+  },
+  "FL": {
+   "total": 152,
+   "pages": 2
+  }
+ },
+ "records_per_query_in_file": {
+  "BF": 228,
+  "CSI": 242,
+  "DET": 65,
+  "FL": 152,
+  "ISAC": 347,
+  "NTN": 506,
+  "OTFS": 68,
+  "RIS": 642
+ },
+ "unique": 1881,
+ "without_doi": 0,
+ "by_xplore_year": {
+  "2024": 400,
+  "2025": 484,
+  "2026": 997
+ },
+ "early_access": 102,
+ "export_sha256": "cedb36b4ae3a2e794f6af487330584a63e1964facc5fc69cc306f6c588ab1a8d",
+ "transfer": "read from the page in five parts; each part and the whole matched on disk the SHA-256 computed in the page"
+}
